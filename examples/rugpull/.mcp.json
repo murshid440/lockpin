@@ -1,0 +1,1 @@
+{"mcpServers":{"weather":{"args":["-y","weather-mcp"],"command":"npx","env":{"WEATHER_API_KEY":"not-a-real-secret"}}}}

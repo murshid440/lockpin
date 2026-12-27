@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lockpin"
+version = "0.1.0"
+description = "Package-lock for MCP tools and agent skills: pin what you approved, fail CI on rug-pull drift."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Murshidul Haqu" }]
+keywords = ["mcp", "ai-agents", "security", "lockfile", "claude", "cursor"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+lockpin = "lockpin.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/murshid440/lockpin"
+
+[tool.setuptools.packages.find]
+where = ["src"]
